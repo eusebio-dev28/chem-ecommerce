@@ -2,6 +2,7 @@ import { faBars, faSearch, faShoppingCart } from "@fortawesome/free-solid-svg-ic
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { Link } from "react-router-dom";
 import { BrowserRouter as Router } from "react-router-dom";
+import Header from "./components/Head";
 
 function App() {
   return (
@@ -44,6 +45,7 @@ function App() {
             </div>
           </div>
         </div>
+        <Header />
       </div>
     </Router>
   );
