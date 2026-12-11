@@ -47,7 +47,7 @@ npm install
 **4. Iniciar o servidor de desenvolvimento**
 
 ```bash
-npm run dev
+npm start
 ```
 
 ## Estrutura do projeto
