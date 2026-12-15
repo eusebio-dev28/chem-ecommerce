@@ -1,0 +1,109 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Notebook ASUS Azul",
+            "image": "/images/products/product-1.png",
+            "rating": 4.5,
+            "price": 650000
+        },
+        {
+            "id": 2,
+            "name": "Notebook Dell Latitude",
+            "image": "/images/products/product-2.png",
+            "rating": 4.5,
+            "price": 720000
+        },
+        {
+            "id": 3,
+            "name": "Notebook Gamer Dell",
+            "image": "/images/products/product-3.png",
+            "rating": 5,
+            "price": 980000
+        },
+        {
+            "id": 4,
+            "name": "Kit Gamer Teclado, Rato e Headset",
+            "image": "/images/products/product-4.png",
+            "rating": 4,
+            "price": 125000
+        },
+        {
+            "id": 5,
+            "name": "Placa Gráfica MSI GTX 1660",
+            "image": "/images/products/product-5.png",
+            "rating": 4.5,
+            "price": 310000
+        },
+        {
+            "id": 6,
+            "name": "Comando PlayStation 5",
+            "image": "/images/products/product-6.png",
+            "rating": 5,
+            "price": 92000
+        },
+        {
+            "id": 7,
+            "name": "Cadeira Gamer Vermelha",
+            "image": "/images/products/product-7.png",
+            "rating": 4.5,
+            "price": 180000
+        },
+        {
+            "id": 8,
+            "name": "Apple iPhone 14 Pro",
+            "image": "/images/products/product-8.png",
+            "rating": 5,
+            "price": 480000
+        },
+        {
+            "id": 9,
+            "name": "Samsung Galaxy S23 Ultra",
+            "image": "/images/products/product-9.png",
+            "rating": 4.5,
+            "price": 520000
+        },
+        {
+            "id": 10,
+            "name": "Asus ROG Smartphone",
+            "image": "/images/products/product-10.png",
+            "rating": 4.5,
+            "price": 450000
+        },
+        {
+            "id": 11,
+            "name": "Xiaomi 12S Ultra",
+            "image": "/images/products/product-11.png",
+            "rating": 4,
+            "price": 360000
+        },
+        {
+            "id": 12,
+            "name": "Xbox Series X",
+            "image": "/images/products/product-12.png",
+            "rating": 5,
+            "price": 390000
+        },
+        {
+            "id": 13,
+            "name": "Volante Thrustmaster",
+            "image": "/images/products/product-13.png",
+            "rating": 4.5,
+            "price": 220000
+        },
+        {
+            "id": 14,
+            "name": "PlayStation 5",
+            "image": "/images/products/product-14.png",
+            "rating": 5,
+            "price": 410000
+        },
+        {
+            "id": 15,
+            "name": "PC Gamer AORUS",
+            "image": "/images/products/product-15.png",
+            "rating": 5,
+            "price": 850000
+        }
+    ]
+}
